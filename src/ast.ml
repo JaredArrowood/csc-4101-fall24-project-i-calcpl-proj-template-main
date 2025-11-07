@@ -1,12 +1,20 @@
 type bop = 
-  | Add
-  | Mult
-  | Leq
+| Mult
+| FMult
+| Div
+| FDiv
+| Add
+| FAdd
+| Sub
+| FSub
+| Leq
+| Geq
 
 (** [typ] represents the type of an expression. *)
 type typ =
   | TInt
   | TBool
+  | TFloat
 
 type expr = 
 | Var of string

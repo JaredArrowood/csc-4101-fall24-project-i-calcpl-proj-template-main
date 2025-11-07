@@ -7,6 +7,7 @@ type token =
   | THEN
   | RPAREN
   | PLUS
+  | MINUS
   | LPAREN
   | LET
   | LEQ
@@ -15,10 +16,18 @@ type token =
   | IN
   | IF
   | ID of (string)
+  | GEQ
+  | FTIMES
+  | FPLUS
+  | FMINUS
+  | FLOAT_TYPE
+  | FLOAT of (float)
+  | FDIV
   | FALSE
   | EQUALS
   | EOF
   | ELSE
+  | DIV
   | COLON
   | BOOL_TYPE
 

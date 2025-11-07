@@ -1,0 +1,370 @@
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Runner: sequential
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Chooser: simple
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration suite_name = "suite"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration cache_filename = "C:\\Users\\jared\\Desktop\\CompSci_Projects\\CSC-4101\\csc-4101-fall24-project-i-calcpl-proj-template-main\\_build\\oUnit-$(suite_name).cache"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration run_gc_full_major = "true"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration display = "true"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration results_style_1_X = "false"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration testdata_dir = "none"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration health_check_interval = "1."
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration verbose = "false"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration chooser = "simple"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration output_html_dir = "none"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration processes_kill_period = "5."
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration runner = "sequential"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration shards = "2"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration processes_grace_period = "5."
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration log_encoding = "utf-8"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration output_junit_file = "none"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration ci = "false"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Configuration output_file = "C:\\Users\\jared\\Desktop\\CompSci_Projects\\CSC-4101\\csc-4101-fall24-project-i-calcpl-proj-template-main\\_build\\oUnit-$(suite_name)-$(shard_id).log"
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:0:int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:0:int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:0:int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:1:add.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:1:add is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:1:add.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:2:adds.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:2:adds is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:2:adds.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:3:let.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:3:let is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:3:let.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:4:lets.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:4:lets is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:4:lets.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:5:mul1.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:5:mul1 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:5:mul1.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:6:mul2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:6:mul2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:6:mul2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:7:mul3.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:7:mul3 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:7:mul3.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:8:mul4.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:8:mul4 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:8:mul4.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:9:if1.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:9:if1 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:9:if1.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:10:true.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:10:true is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:10:true.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:11:leq.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:11:leq is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:11:leq.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:12:if2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:12:if2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:12:if2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:13:if3.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:13:if3 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:13:if3.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:14:letif.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:14:letif is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:14:letif.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:15:invalid plus.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:15:invalid plus is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:15:invalid plus.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:16:invalid mult.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:16:invalid mult is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:16:invalid mult.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:17:invalid leq.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:17:invalid leq is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:17:invalid leq.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:18:invalid guard.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:18:invalid guard is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:18:invalid guard.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:19:unbound.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:19:unbound is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:19:unbound.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:20:sub.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:20:sub is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:20:sub.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:21:subs.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:21:subs is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:21:subs.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:22:subadd.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:22:subadd is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:22:subadd.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:23:subadd2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:23:subadd2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:23:subadd2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:24:submuls.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:24:submuls is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:24:submuls.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:25:div.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:25:div is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:25:div.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:26:div2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:26:div2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:26:div2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:27:div3.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:27:div3 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:27:div3.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:28:div4.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:28:div4 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:28:div4.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:29:div5.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:29:div5 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:29:div5.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:30:div6.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:30:div6 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:30:div6.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:31:geq.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:31:geq is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:31:geq.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:32:geq2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:32:geq2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:32:geq2.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:33:if4.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:33:if4 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:33:if4.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:34:float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:34:float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:34:float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:35:add_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:35:add_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:35:add_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:36:adds_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:36:adds_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:36:adds_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:37:let_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:37:let_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:37:let_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:38:lets_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:38:lets_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:38:lets_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:39:mul1_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:39:mul1_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:39:mul1_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:40:mul2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:40:mul2_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:40:mul2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:41:mul3_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:41:mul3_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:41:mul3_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:42:mul4_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:42:mul4_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:42:mul4_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:43:leq_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:43:leq_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:43:leq_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:44:leq_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:44:leq_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:44:leq_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:45:geq_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:45:geq_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:45:geq_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:46:geq2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:46:geq2_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:46:geq2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:47:sub_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:47:sub_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:47:sub_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:48:subs_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:48:subs_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:48:subs_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:49:subadd_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:49:subadd_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:49:subadd_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:50:subadd2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:50:subadd2_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:50:subadd2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:50:subadd2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:51:submuls_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:51:submuls_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:51:submuls_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:51:submuls_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:52:div_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:52:div_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:52:div_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:52:div_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:53:div2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:53:div2_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:53:div2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:53:div2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:54:div3_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:54:div3_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:54:div3_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:55:div4_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:55:div4_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:55:div4_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:55:div4_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:56:div5_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:56:div5_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:56:div5_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:56:div5_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:57:div6_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:57:div6_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:57:div6_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:57:div6_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:58:let_int_err.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:58:let_int_err is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:58:let_int_err.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:59:let_float_err.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:59:let_float_err is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:59:let_float_err.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:60:invalid plus_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:60:invalid plus_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:60:invalid plus_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:61:invalid plus_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:61:invalid plus_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:61:invalid plus_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:62:invalid mult_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:62:invalid mult_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:62:invalid mult_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:63:invalid mult_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:63:invalid mult_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:63:invalid mult_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:64:invalid sub_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:64:invalid sub_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:64:invalid sub_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:65:invalid sub_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:65:invalid sub_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:65:invalid sub_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:66:invalid div_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:66:invalid div_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:66:invalid div_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:67:invalid div_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:67:invalid div_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:67:invalid div_float_int.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:68:invalid guard_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:68:invalid guard_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:68:invalid guard_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:69:invalid leq_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:69:invalid leq_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:69:invalid leq_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Start test suite:70:invalid geq_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:70:invalid geq_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: End test suite:70:invalid geq_float.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: ==============
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Summary:
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:70:invalid geq_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:69:invalid leq_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:68:invalid guard_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:67:invalid div_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:66:invalid div_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:65:invalid sub_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:64:invalid sub_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:63:invalid mult_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:62:invalid mult_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:61:invalid plus_float_int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:60:invalid plus_float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:59:let_float_err is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:58:let_int_err is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:57:div6_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:57:div6_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:56:div5_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:56:div5_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:55:div4_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:55:div4_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:54:div3_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:53:div2_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:53:div2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:52:div_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:52:div_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:51:submuls_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:51:submuls_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Test suite:50:subadd2_f has failed.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: not equal in test suite:50:subadd2_f.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Raised at OUnitAssert.assert_failure in file "src/lib/ounit2/advanced/oUnitAssert.ml", line 45, characters 2-27
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: Called from OUnitRunner.run_one_test.(fun) in file "src/lib/ounit2/advanced/oUnitRunner.ml", line 83, characters 13-26
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 E: 
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:49:subadd_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:48:subs_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:47:sub_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:46:geq2_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:45:geq_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:44:leq_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:43:leq_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:42:mul4_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:41:mul3_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:40:mul2_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:39:mul1_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:38:lets_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:37:let_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:36:adds_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:35:add_f is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:34:float is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:33:if4 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:32:geq2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:31:geq is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:30:div6 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:29:div5 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:28:div4 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:27:div3 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:26:div2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:25:div is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:24:submuls is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:23:subadd2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:22:subadd is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:21:subs is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:20:sub is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:19:unbound is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:18:invalid guard is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:17:invalid leq is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:16:invalid mult is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:15:invalid plus is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:14:letif is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:13:if3 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:12:if2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:11:leq is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:10:true is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:9:if1 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:8:mul4 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:7:mul3 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:6:mul2 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:5:mul1 is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:4:lets is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:3:let is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:2:adds is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:1:add is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Test suite:0:int is successful.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Ran: 71 tests in: 0.03 seconds.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Cases: 71.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Tried: 71.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Errors: 0.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Failures: 7.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Skip: 0.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Todo: 0.
+2025-11-07T18:28:59+00:00 Jareds-Pro-9#00 I: Timeout: 0.
