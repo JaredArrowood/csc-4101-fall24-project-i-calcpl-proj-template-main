@@ -1,0 +1,25 @@
+type token =
+    TRUE
+  | TIMES
+  | THEN
+  | RPAREN
+  | PLUS
+  | LPAREN
+  | LET
+  | LEQ
+  | INT_TYPE
+  | INT of int
+  | IN
+  | IF
+  | ID of string
+  | FALSE
+  | EQUALS
+  | EOF
+  | ELSE
+  | COLON
+  | BOOL_TYPE
+val menhir_begin_marker : int
+val xv_typ : Ast.typ
+val xv_prog : Ast.expr
+val xv_expr : Ast.expr
+val menhir_end_marker : int
