@@ -154,13 +154,13 @@ and eval_let x e1 e2 =
 and eval_bop bop e1 e2 = 
   match bop, eval e1, eval e2 with
   | Add, Int a, Int b -> Int (a + b)
-  | FAdd, Float a, Float b -> Float (a +. b)
+  | FAdd, Float a, Float b -> Float (round_dfrac 2 (a +. b))
   | Sub, Int a, Int b -> Int (a - b)
-  | FSub, Float a, Float b -> Float (a -. b)
+  | FSub, Float a, Float b -> Float (round_dfrac 2 (a -. b))
   | Mult, Int a, Int b -> Int (a * b)
-  | FMult, Float a, Float b -> Float (a *. b)
+  | FMult, Float a, Float b -> Float (round_dfrac 2 (a *. b))
   | Div, Int a, Int b -> Int (a / b)
-  | FDiv, Float a, Float b -> Float (a /. b)
+  | FDiv, Float a, Float b -> Float (round_dfrac 2 (a /. b))
   | Leq , Int a, Int b -> Bool (a <= b)
   | Leq , Float a, Float b -> Bool (a <= b)
   | Geq, Int a, Int b -> Bool (a >= b)
